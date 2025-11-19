@@ -1,5 +1,4 @@
 Name: OLUSANYA OLUWADAIRESAYEMI
 Matric Number: 22CG031926
-Live URL: https://zof.onrender.com/
-GitHub Repository: [Your GitHub repository link]
-
+Live URL: https://zof-project-eqmt.onrender.com
+GitHub Repository: https://github.com/Machine-reader17/ZOF_Project
